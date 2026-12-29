@@ -1,11 +1,11 @@
-<h1 align="center">Yash Kamble</h1>
+<h1>Yash Kamble</h1>
 
-<p align="center">
+<p>
   <b>Software Engineering Student · Backend &amp; Systems</b><br>
   Seeking SDE Internships
 </p>
 
-<p align="center">
+<p>
   <a href="https://www.linkedin.com/in/yash-kamble-2135a8280/">LinkedIn</a> ·
   <a href="https://codolio.com/profile/anwenx">Codolio</a> ·
   <a href="mailto:yashkaamble1308@gmail.com">Email</a>
