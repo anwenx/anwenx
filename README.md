@@ -28,6 +28,17 @@ I’m a B.Tech student in Electronics and Communication Engineering at IIIT Mani
 
 `Node.js` `SQLite` `REST API`
 
+```mermaid
+flowchart LR
+    C[Client] -->|enqueue| A[HTTP API]
+    A --> D[(SQLite)]
+    W[Worker] -->|claim with lease| A
+    W -->|ack| S[Succeeded]
+    W -->|nack| R{Retries left?}
+    R -->|yes, after backoff| D
+    R -->|no| X[Dead-letter]
+```
+
 ### [diskkv](https://github.com/anwenx/diskkv) · Embedded key-value store
 > A Bitcask-style database built on an append-only log. A learning project, using only the Go standard library.
 
