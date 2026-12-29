@@ -48,6 +48,16 @@ flowchart LR
 
 `Go`
 
+```mermaid
+flowchart LR
+    P[Put / Delete] -->|append record| L[(Append-only log)]
+    P -->|update| I[In-memory index]
+    G[Get] -->|look up key| I
+    I -->|offset and size| L
+    L -->|replay on open| I
+    L -->|compaction| N[(New log with live records)]
+```
+
 ### [FormaFlow](https://github.com/anwenx/formaflow) · Dynamic form engine *(in development)*
 > Aims to turn natural-language input into structured form data.
 
