@@ -66,6 +66,14 @@ flowchart LR
 
 `TypeScript` `React` `Express`
 
+## What Happens When Things Break
+
+| Failure | Behaviour | Proof |
+| --- | --- | --- |
+| A QueueForge worker is killed mid-job | The lease expires and another worker retries the job | [Crash demo](https://github.com/anwenx/QueueForge/blob/main/examples/crash-demo.sh) |
+| diskkv is left with a half-written last record | The record is cut off on the next open | [Recovery tests](https://github.com/anwenx/diskkv/blob/main/internal/storage/store_test.go) |
+| A client resends a job with the same idempotency key | No duplicate job is created | [API test](https://github.com/anwenx/QueueForge/blob/main/test/server.test.js) |
+
 ## Experience
 
 **Web Development Intern** · Axlero (Remote) · *Jul 2026 – Present*
